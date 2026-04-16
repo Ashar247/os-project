@@ -1,0 +1,9 @@
+ru.py
+test.py
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+yolo26n.pt
+yolov8n.pt

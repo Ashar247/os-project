@@ -1,0 +1,8 @@
+path: C:/Users/Mohd Ashar Ahmad/ml/crop-and-weed-detection-data-with-bounding-boxes/versions/1
+
+train: images/train
+val: images/val
+
+names:
+  0: crop
+  1: weed
