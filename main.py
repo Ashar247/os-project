@@ -9,12 +9,12 @@ def main() -> None:
     # 🔧 Spray control variables
     spraying = False
     spray_start = 0
-    spray_time = 5      # seconds
-    cooldown = 3        # seconds
+    spray_time = 5
+    cooldown = 3
     last_spray_end = 0
 
     # 📦 Load model
-    model_path = Path(r"C:\Users\Mohd Ashar Ahmad\runs\detect\train20\weights\best.pt")
+    model_path = Path("model/best.pt")
     if not model_path.exists():
         raise FileNotFoundError(f"Model file not found: {model_path}")
 
